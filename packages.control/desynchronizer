@@ -3,7 +3,7 @@
 function desynchronizer_setup() {
 	__info "setting up desynchronizer"
 
-	cd "$__desynchronizer_library_path/"
+	cd "$__desynchronizer_package_path/"
 
 	echo "$PWD"
 
