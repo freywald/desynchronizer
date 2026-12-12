@@ -2,6 +2,5 @@
 /promos/*
 !/promos/official-hymn-desynchronizer.mp3
 archive/
-/packages/packages.pinned.sources
-/packages/core/*
-/packages/user/*
+/packages/*
+!/packages/packages.pinned.sources
