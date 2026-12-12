@@ -9,10 +9,10 @@ https://github.com/freywald/ex10dead-common-library
 # apt=xxhash
 
 # _type=requirement
-# apt=moreutils
+# apt=rsync
 
 # _type=requirement
 # apt=rclone
 
 # _type=requirement
-# apt=rsync
+# apt=moreutils
